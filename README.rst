@@ -48,11 +48,6 @@ Install
 .. image:: https://raw.githubusercontent.com/svenkreiss/pysparkling/master/docs/readthedocs.png
    :target: https://pysparkling.trivial.io
 
-
-Other links:
-`Github <https://github.com/svenkreiss/pysparkling>`_,
-|pypi-badge|, |test-badge|, |docs-badge|
-
 .. |pypi-badge| image:: https://badge.fury.io/py/pysparkling.svg
    :target: https://pypi.python.org/pypi/pysparkling/
 .. |test-badge| image:: https://github.com/svenkreiss/pysparkling/workflows/Tests/badge.svg
